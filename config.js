@@ -4,13 +4,13 @@
 
 module.exports = {
     // Bot Owner Configuration
-    ownerNumber: ['917034898741','917034898741'], // Add your number without + or spaces (e.g., 919876543210)
+    ownerNumber: ['918281381117','918281381117'], // Add your number without + or spaces (e.g., 919876543210)
     ownerName: ['Kuttu Bot MD', 'Goutham Josh'], // Owner names corresponding to ownerNumber array
     
     // Bot Configuration
     botName: 'Kuttu Bot MD',
     prefix: '.',
-    sessionName: 'session',
+    sessionName: 'Tomin',
     // MongoDB (optional). Same URI on every host (Koyeb, Render, ...) = shared blocked groups, settings, mods, warnings, users.
     mongoUri: process.env.MONGODB_URI || '',
     mongoDbName: process.env.MONGODB_DB || 'kuttubot',
